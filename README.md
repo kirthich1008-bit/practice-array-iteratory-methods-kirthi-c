@@ -1,1 +1,0 @@
-# practice-array-iteratory-methods-kirthi-c
